@@ -1,0 +1,3 @@
+![Mission kids logo](https://github.com/user-attachments/assets/25c0fceb-4e72-482e-9d01-337269bd5996)
+
+#  The Community Youth Center would like to welcome you to an all-inclusive caring, fun, learning facility where we have experienced professionals ready to take on developmental challenges as we strive to make a difference caring for your loved ones. We have included a before and after-school program which allows provisions for pickups and drop offs, to and from school. We are the only licensed community center in town that offers quality care 24 hours 6 days a week. Our days of operation are Monday 5:30 a.m. through Saturday 11:30pm closed on Sunday #
