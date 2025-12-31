@@ -1,39 +1,117 @@
-     /* --- NAVIGATION BAR --- */
-nav {
-  background-color: #4b2c4f;
-  overflow: hidden;
-}
+     <!DOCTYPE html>
+<html lang="en">
 
-nav a {
-  float: left;
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 14px 20px;
-  text-decoration: none;
-  font-size: 18px;
-}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mission Community Youth Center Inc.</title>
 
-nav a:hover {
-  background-color: #6a3b6e;
-}
+  <style>
+    body {
+      background-color: rgb(182, 175, 164);
+      color: rgb(81, 64, 3);
+      font-family: Arial, Helvetica, sans-serif;
+      margin-left: 100px;
+      margin-right: 100px;
+      padding: 0;
+    }
 
-/* --- MAIN CONTENT --- */
-.main {
-  padding: 40px;
-  text-align: center;
-}
+    header {
+      text-align: center;
+      padding: 20px;
+    }
 
-.main img {
-  width: 80%;
-  max-width: 300px;
-  height: auto;
-  margin-bottom: 30px;
-}
-  max-width: 100px;
-  font-size: 100px;
-  color: rgb(40, 10, 57);
+    header h1 {
+      font-size: 40px;
+      color: rgb(96, 68, 10);
+      margin: 0;
+    }
 
-    padding: 10px;
-  text-align: justify;
-![Mission kids logo](https://github.com/user-attachments/assets/eeb64992-7e4b-4068-82a5-4493db46c1fc)
+    nav {
+      background-color: #8e5311;
+      overflow: hidden;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      float: left;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    nav a:hover {
+      background-color: #d08f0e;
+    }
+
+    .main {
+      font-weight: bold;
+      font-size: 22px;
+      padding: 40px;
+      margin-inline-start: 5%;
+      margin-inline-end: 5%;
+      text-align: justify;
+    }
+
+    .main img {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      display: block;
+      margin: 40px auto;
+      border-radius: 12px;
+    }
+
+    footer {
+      background-color: #7e5a0e;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      margin-top: 40px;
+      position: relative;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Mission Community Youth Center Inc.</h1>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="MissionHome.html">Home</a>
+    <a href="enrollment.html">Enrollment</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="events.html">Events</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="main">
+
+    <p>
+      Mission Community Youth Center Inc. is a non-profit organization dedicated to providing a safe,
+      supportive, and enriching environment for children and families in our community. We offer a wide
+      range of programs and services designed to foster growth, learning, and development in a fun and
+      engaging way.
+    </p>
+
+    <img src="mission-logo.jpeg" alt="">
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Mission Community Youth Center Inc. | Privacy Policy | Terms of Service</p>
+  </footer>
+
+</body>
+
+</html>
